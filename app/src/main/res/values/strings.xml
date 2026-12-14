@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">MoodTunes</string>
+    <string name="title_scan">Scan Mood</string>
+    <string name="title_playlists">Library</string>
+    <string name="title_trends">Trends</string>
+    <string name="title_profile">Personal</string>
+    <string name="tagline">Your Mood, your Tunes</string>
+    <string name="scan_prompt">Align your face inside the viewfinder</string>
+    <string name="error_no_face">No human face detected! Please position your face inside the frame.</string>
+    <string name="face_detected">Human Face Verified</string>
+    <string name="analyzing_expression">Analyzing Facial Expression…</string>
+    <string name="btn_start_scan">Start Real-Time Scan</string>
+    <string name="btn_stop_scan">Stop Scanner</string>
+    <string name="btn_play_music">Play Mood Playlist</string>
+    <string name="import_local_music">Import Local Music</string>
+    <string name="manage_local_music">Manage Library</string>
+    <string name="empty_library_title">No Local Songs Imported Yet</string>
+    <string name="empty_library_subtitle">Import MP3, M4A, WAV, or FLAC audio files from your device to build your MoodTunes library.</string>
+    <string name="tflite_missing_title">FER+ Model Not Found in Assets</string>
+    <string name="tflite_missing_message">Upload ferplus_model_pd_best.tflite into app/src/main/assets/ for live neural emotion classification. Face tracking and manual mood calibration remain active.</string>
+    <string name="face_not_detected_title">Human Face Not Detected</string>
+    <string name="manual_mood_prompt">Select your mood manually to play matching music:</string>
+    <string name="retry_face_scan">Retry Face Scan</string>
+    <string name="mood_happy">Happy</string>
+    <string name="mood_natural">Natural</string>
+    <string name="mood_sad">Sad</string>
+    <string name="mood_angry">Angry</string>
+</resources>

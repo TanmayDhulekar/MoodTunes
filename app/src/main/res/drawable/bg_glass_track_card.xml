@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Deep Glass Translucent Obsidian Base -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="18dp" />
+            <solid android:color="#26121D2C" />
+        </shape>
+    </item>
+
+    <!-- Frosted White Overlay with iOS Specular Gradient Blur Effect -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="18dp" />
+            <gradient
+                android:angle="135"
+                android:startColor="#38FFFFFF"
+                android:centerColor="#18FFFFFF"
+                android:endColor="#08FFFFFF" />
+            <stroke
+                android:width="1.2dp"
+                android:color="#4D2BE3C2" />
+        </shape>
+    </item>
+</layer-list>

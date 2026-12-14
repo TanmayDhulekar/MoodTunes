@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ios_bg"
+    android:fitsSystemWindows="true">
+
+    <!-- Animated Mood Breathing Gradient Background Layer -->
+    <com.example.ui.MoodAtmosphereView
+        android:id="@+id/view_mood_atmosphere"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentBottom="true" />
+
+    <!-- Tab Contents Container -->
+
+    <!-- Floating Persistent Mini-Player Bar -->
+    <FrameLayout
+        android:id="@+id/container_tabs"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/layout_bottom_nav_container"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="-1dp"
+        android:layout_marginBottom="1dp">
+
+        <include
+            android:id="@+id/view_tab_home"
+            layout="@layout/tab_home"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="visible" />
+
+        <include
+            android:id="@+id/view_tab_navigate"
+            layout="@layout/tab_navigate"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone" />
+
+        <include
+            android:id="@+id/view_tab_scan"
+            layout="@layout/tab_scan"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone" />
+
+        <include
+            android:id="@+id/view_tab_library"
+            layout="@layout/tab_library"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone" />
+
+        <include
+            android:id="@+id/view_tab_personal"
+            layout="@layout/tab_personal"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone" />
+
+        <include
+            android:id="@+id/view_tab_trends"
+            layout="@layout/tab_trends"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:id="@+id/layout_mini_player"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/layout_bottom_nav_container"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/bg_mini_player_glass"
+        android:clipToOutline="true"
+        android:elevation="20dp"
+        android:orientation="vertical"
+        android:outlineProvider="background"
+        android:translationZ="16dp"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="10dp"
+            android:paddingTop="8dp"
+            android:paddingEnd="12dp"
+            android:paddingBottom="6dp">
+
+            <ImageView
+                android:id="@+id/mini_player_cover"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:background="@drawable/bg_ios_pill"
+                android:contentDescription="Mini player cover"
+                android:scaleType="centerCrop"
+                android:src="@drawable/img_poster_nature" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tv_mini_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:text="Select a track"
+                    android:textColor="@color/text_primary"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tv_mini_artist"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:text="Local Audio Library"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/mini_btn_play_pause"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_ios_pill_active"
+                android:contentDescription="Play or Pause"
+                android:padding="12dp"
+                android:src="@drawable/ic_play" />
+
+            <ImageView
+                android:id="@+id/mini_btn_queue"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="6dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Open Playback Queue"
+                android:padding="12dp"
+                android:src="@drawable/ic_queue_music" />
+        </LinearLayout>
+
+        <ProgressBar
+            android:id="@+id/mini_player_progress"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="3dp"
+            android:background="@android:color/transparent"
+            android:max="100"
+            android:progress="0"
+            android:progressDrawable="@drawable/bg_neon_progress" />
+    </LinearLayout>
+
+    <!-- 5-Tab Bottom Navigation Bar Container with Elevated Center Scan Button -->
+    <RelativeLayout
+        android:id="@+id/layout_bottom_nav_container"
+        android:layout_width="match_parent"
+        android:layout_height="72dp"
+        android:layout_alignParentBottom="true"
+        android:elevation="24dp"
+        android:translationZ="18dp">
+
+        <LinearLayout
+            android:id="@+id/layout_bottom_nav_bar"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_alignParentBottom="true"
+            android:background="@drawable/bg_bottom_nav_glass"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <!-- Tab 1: Home -->
+            <LinearLayout
+                android:id="@+id/nav_item_home"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:id="@+id/nav_icon_home"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:contentDescription="Home Tab"
+                    android:src="@drawable/ic_nav_home" />
+
+                <TextView
+                    android:id="@+id/nav_text_home"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Home"
+                    android:textColor="@color/ios_blue"
+                    android:textSize="10sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Tab 2: Trends -->
+            <LinearLayout
+                android:id="@+id/nav_item_trends"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:id="@+id/nav_icon_trends"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:contentDescription="Trends Tab"
+                    android:src="@drawable/ic_trends" />
+
+                <TextView
+                    android:id="@+id/nav_text_trends"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Trends"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="10sp" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1.2" />
+
+            <!-- Tab 4: Library -->
+            <LinearLayout
+                android:id="@+id/nav_item_library"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:id="@+id/nav_icon_library"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:contentDescription="Library Tab"
+                    android:src="@drawable/ic_nav_library" />
+
+                <TextView
+                    android:id="@+id/nav_text_library"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Library"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="10sp" />
+            </LinearLayout>
+
+            <!-- Tab 5: Personal -->
+            <LinearLayout
+                android:id="@+id/nav_item_personal"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:id="@+id/nav_icon_personal"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:contentDescription="Personal Tab"
+                    android:src="@drawable/ic_nav_personal" />
+
+                <TextView
+                    android:id="@+id/nav_text_personal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Personal"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="10sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Center Elevated Glowing Neon AI Scanner Button -->
+        <FrameLayout
+            android:id="@+id/nav_item_center_scan"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_alignParentTop="true"
+            android:layout_centerHorizontal="true"
+            android:background="@drawable/bg_center_scan_btn"
+            android:clickable="true"
+            android:contentDescription="AI Mood Scanner"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:layout_gravity="center"
+                android:contentDescription="AI Mood Scanner"
+                android:src="@drawable/ic_nav_scan_center" />
+        </FrameLayout>
+    </RelativeLayout>
+
+</RelativeLayout>

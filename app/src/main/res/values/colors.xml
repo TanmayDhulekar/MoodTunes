@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cyber-Obsidian & Glass System Colors -->
+    <color name="ios_bg">#001230</color>
+    <color name="ios_card">#0E131A</color>
+    <color name="ios_card_elevated">#141C26</color>
+    <color name="ios_glass_surface">#222BE3C2</color>
+    <color name="ios_glass_surface_subtle">#122BE3C2</color>
+    <color name="ios_glass_border">#332BE3C2</color>
+    <color name="ios_glass_border_active">#772BE3C2</color>
+
+    <!-- Primary Neon Teal Accents (#2BE3C2) -->
+    <color name="theme_primary">#2BE3C2</color>
+    <color name="ios_blue">#2BE3C2</color>
+    <color name="ios_mint">#2BE3C2</color>
+    <color name="ios_orange">#2BE3C2</color>
+    <color name="ios_pink">#2BE3C2</color>
+    <color name="ios_purple">#2BE3C2</color>
+    <color name="ios_indigo">#2BE3C2</color>
+    <color name="ios_red">#FF453A</color>
+    <color name="ios_yellow">#2BE3C2</color>
+    <color name="accent_gold">#FFD60A</color>
+
+    <!-- Typography (Cool Obsidian Slate) -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#8EABC0</color>
+    <color name="text_muted">#526A78</color>
+
+    <!-- Emotion Indicators -->
+    <color name="emotion_happy">#FFD60A</color>
+    <color name="emotion_energetic">#2BE3C2</color>
+    <color name="emotion_calm">#30D158</color>
+    <color name="emotion_natural">#34C759</color>
+    <color name="emotion_melancholy">#0A84FF</color>
+    <color name="emotion_stressed">#FF453A</color>
+    <color name="emotion_surprised">#2BE3C2</color>
+
+    <!-- Basics -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>

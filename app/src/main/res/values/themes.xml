@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.MoodTunes" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/ios_bg</item>
+        <item name="android:statusBarColor">@color/ios_bg</item>
+        <item name="android:navigationBarColor">@color/ios_bg</item>
+        <item name="colorPrimary">@color/ios_blue</item>
+        <item name="colorSecondary">@color/ios_mint</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- Theme specifically for opening screen to eliminate system window splash/preview -->
+    <style name="Theme.MoodTunes.Opening" parent="Theme.MoodTunes">
+        <item name="android:windowBackground">@color/ios_bg</item>
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowSplashScreenBackground" tools:targetApi="s">@color/ios_bg</item>
+        <item name="android:windowSplashScreenAnimatedIcon" tools:targetApi="s">@drawable/splash_empty_icon</item>
+        <item name="android:windowSplashScreenAnimationDuration" tools:targetApi="s">0</item>
+    </style>
+
+    <style name="GlassPlayerAnimation">
+        <item name="android:windowEnterAnimation">@anim/glass_expand_enter</item>
+        <item name="android:windowExitAnimation">@anim/glass_expand_exit</item>
+    </style>
+
+    <style name="GlassBottomSheetDialog" parent="Theme.Material3.Dark.BottomSheetDialog">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="bottomSheetStyle">@style/GlassBottomSheetModal</item>
+    </style>
+
+    <style name="GlassBottomSheetModal" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="android:background">@android:color/transparent</item>
+    </style>
+
+    <style name="Theme.MyApplication" parent="Theme.MoodTunes" />
+</resources>

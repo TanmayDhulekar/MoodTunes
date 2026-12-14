@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Deep Glass Base -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="24dp" />
+            <solid android:color="#E6151824" />
+        </shape>
+    </item>
+
+    <!-- Frosted Gradient Sheen & Specular Rim Light -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="24dp" />
+            <gradient
+                android:angle="135"
+                android:endColor="#10FFFFFF"
+                android:centerColor="#1EFFFFFF"
+                android:startColor="#2DFFFFFF" />
+            <stroke
+                android:width="1.2dp"
+                android:color="#3AFFFFFF" />
+        </shape>
+    </item>
+</layer-list>
