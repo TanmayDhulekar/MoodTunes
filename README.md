@@ -24,4 +24,4 @@ MoodTunes is an offline emotion-based Android audio player that detects a user's
 - Run the installation process, scan for security if asked, and run the application.
 
 ## Author
-Tanmay Dhulekar - 
+Tanmay Dhulekar
