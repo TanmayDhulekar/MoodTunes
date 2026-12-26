@@ -1,6 +1,6 @@
 # MoodTunes
 
-MoodTunes is an offline emotion-based Android audio player that detects a user's facial expressions to play songs.
+MoodTunes is a local, offline emotion-based Android audio player that detects a user's facial expressions to play songs.
 
 ## Features
 - Uses the device's front camera for capturing live frames.
